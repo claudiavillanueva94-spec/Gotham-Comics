@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gotham Comics | Contacto</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+
+    <header>
+
+        <img src="../Imagenes/Logo.png" alt="Logo de Batman" class="logo">
+
+        <h1>GOTHAM COMICS<span class="copyright">©</span></h1>
+
+        <p class="subtitulo">Todo lo que debes saber sobre Batman</p>
+
+    </header>
+
+
+    <nav>
+
+        <div class="menu-contenedor">
+
+            <img src="../Imagenes/Batman-BrazosCruzados.png"
+                 alt="Batman con los brazos cruzados"
+                 class="batman-menu">
+
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="comics.html">Cómics</a></li>
+                <li><a href="historia.html">Historia</a></li>
+                <li><a href="villanos.html">Villanos</a></li>
+                <li><a href="reseñas.html">Reseñas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+
+            <img src="../Imagenes/Batman-Capa.png"
+                 alt="Batman con capa"
+                 class="batman-menu">
+
+        </div>
+
+    </nav>
+
+
+    <main>
+
+        <section id="contacto">
+
+            <div class="contacto-portada">
+
+                <span class="contacto-etiqueta">ESTAMOS PARA ESCUCHARTE</span>
+
+                <h2>Conectemos desde Gotham</h2>
+
+                <p>
+                    ¿Tienes alguna consulta o quieres compartir contenido
+                    de Batman? Nos encanta conocer a otros fanáticos del
+                    Caballero Oscuro. Completa el formulario y escríbenos.
+                </p>
+
+            </div>
+
+
+            <section class="contacto-contenedor">
+
+                <div class="contacto-encabezado">
+
+                    <span class="contacto-etiqueta">MENSAJE DIRECTO</span>
+
+                    <h3>Escríbenos</h3>
+
+                    <p>
+                        Completa los siguientes campos y envíanos tu mensaje.
+                        ¡Tu opinión es importante para nuestra comunidad!
+                    </p>
+
+                </div>
+
+
+                <form action="https://formspree.io/f/mdekgjnv" method="POST">
+
+                    <div class="contacto-campo">
+
+                        <label for="nombre-contacto">Nombre completo</label>
+
+                        <input type="text"
+                               id="nombre-contacto"
+                               name="nombre"
+                               placeholder="Escribe tu nombre"
+                               required>
+
+                    </div>
+
+
+                    <div class="contacto-campo">
+
+                        <label for="email-contacto">Correo electrónico</label>
+
+                        <input type="email"
+                               id="email-contacto"
+                               name="email"
+                               placeholder="ejemplo@correo.com"
+                               required>
+
+                    </div>
+
+
+                    <div class="contacto-campo">
+
+                        <label for="mensaje-contacto">Mensaje</label>
+
+                        <textarea id="mensaje-contacto"
+                                  name="mensaje"
+                                  rows="6"
+                                  placeholder="Escribe aquí tu mensaje..."
+                                  required></textarea>
+
+                    </div>
+
+
+                    <button type="submit" class="boton-contacto">
+                        Enviar mensaje
+                    </button>
+
+                </form>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>© 2026 Gotham Comics</p>
+
+        <p>Un espacio para los fanáticos del Caballero Oscuro.</p>
+
+    </footer>
+
+</body>
+
+</html>

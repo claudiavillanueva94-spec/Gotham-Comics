@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GOTHAM COMICS | Reseñas</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../styles.css">
+</head>
+
+<body>
+
+    <header>
+
+        <img src="../Imagenes/Logo.png" alt="Logo de Batman" class="logo">
+
+        <h1>GOTHAM COMICS<span class="copyright">©</span></h1>
+
+        <p class="subtitulo">Todo lo que debes saber sobre Batman</p>
+
+    </header>
+
+    <nav>
+
+        <div class="menu-contenedor">
+
+            <img src="../Imagenes/Batman-BrazosCruzados.png"
+                 alt="Batman con los brazos cruzados"
+                 class="batman-menu">
+
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="comics.html">Cómics</a></li>
+                <li><a href="historia.html">Historia</a></li>
+                <li><a href="villanos.html">Villanos</a></li>
+                <li><a href="reseñas.html">Reseñas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+
+            <img src="../Imagenes/Batman-Capa.png"
+                 alt="Batman con capa"
+                 class="batman-menu">
+
+        </div>
+
+    </nav>
+
+
+    <main>
+
+        <section id="resenas">
+
+            <!-- ENCABEZADO -->
+
+            <div class="resenas-portada">
+
+                <span class="resenas-etiqueta">COMUNIDAD GOTHAM COMICS</span>
+
+                <h2>La comunidad opina</h2>
+
+                <p>
+                    Cada cómic cuenta una historia, pero cada lector la vive
+                    de una manera diferente. Descubre las opiniones de otros
+                    fanáticos y comparte tu experiencia con el universo de Batman.
+                </p>
+
+            </div>
+
+
+            <!-- RESEÑAS DESTACADAS -->
+
+            <section class="resenas-destacadas">
+
+                <h3>Reseñas destacadas</h3>
+
+                <p class="resenas-descripcion">
+                    Algunas historias dejan una huella imborrable.
+                    Estas son nuestras recomendaciones para explorar Gotham.
+                </p>
+
+
+                <div class="resenas-grid">
+
+                    <article class="resena-card">
+
+                        <span class="resena-numero">01</span>
+
+                        <span class="resena-categoria">ORÍGENES</span>
+
+                        <h4>Batman: Año Uno</h4>
+
+                        <div class="resena-estrellas">★★★★★</div>
+
+                        <p class="resena-texto">
+                            Una historia imprescindible para conocer los
+                            primeros pasos de Bruce Wayne como Batman.
+                            Frank Miller y David Mazzucchelli construyen
+                            un relato que muestra el nacimiento de un héroe
+                            y el comienzo de su lucha contra la corrupción
+                            que domina Gotham City.
+                        </p>
+
+                        <div class="resena-opinion">
+                            <strong>Opinión de la comunidad:</strong>
+                            <p>
+                                Una excelente historia para comenzar a explorar
+                                Gotham. Su narrativa permite comprender las
+                                motivaciones de Bruce Wayne y cómo fue
+                                construyendo su identidad como vigilante.
+                            </p>
+                        </div>
+
+                        <span class="resena-autor">RESEÑA DE EJEMPLO</span>
+
+                    </article>
+
+
+                    <article class="resena-card">
+
+                        <span class="resena-numero">02</span>
+
+                        <span class="resena-categoria">HISTORIA Y ORIGEN</span>
+
+                        <h4>Batman: El hombre que cae</h4>
+
+                        <div class="resena-estrellas">★★★★★</div>
+
+                        <p class="resena-texto">
+                            Una historia que profundiza en los acontecimientos
+                            que marcaron la vida de Bruce Wayne y definieron
+                            el camino que lo llevaría a convertirse en Batman.
+                            Su recorrido personal permite comprender el
+                            origen de su disciplina, sus habilidades y
+                            su compromiso con la justicia.
+                        </p>
+
+                        <div class="resena-opinion">
+                            <strong>Opinión de la comunidad:</strong>
+                            <p>
+                                Una lectura muy interesante para conocer
+                                las motivaciones del personaje. Permite
+                                entender que detrás del traje y la máscara
+                                existe una historia de pérdida, aprendizaje
+                                y superación.
+                            </p>
+                        </div>
+
+                        <span class="resena-autor">RESEÑA DE EJEMPLO</span>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- FORMULARIO -->
+
+            <section class="resenas-formulario">
+
+                <div class="formulario-encabezado">
+
+                    <span class="resenas-etiqueta">TU OPINIÓN CUENTA</span>
+
+                    <h3>Deja tu propia reseña</h3>
+
+                    <p>
+                        ¿Leíste un cómic de Batman que te encantó?
+                        Cuéntanos qué te pareció y recomienda esa historia
+                        a otros lectores de Gotham.
+                    </p>
+
+                </div>
+
+
+                <form action="https://formspree.io/f/TU_ID_DE_FORMULARIO"
+                      method="POST">
+
+                    <div class="campo-formulario">
+
+                        <label for="nombre-resena">Tu nombre</label>
+
+                        <input type="text"
+                               id="nombre-resena"
+                               name="nombre"
+                               placeholder="Escribe tu nombre"
+                               required>
+
+                    </div>
+
+
+                    <div class="campo-formulario">
+
+                        <label for="email-resena">Tu correo electrónico</label>
+
+                        <input type="email"
+                               id="email-resena"
+                               name="email"
+                               placeholder="ejemplo@correo.com"
+                               required>
+
+                    </div>
+
+
+                    <div class="campo-formulario">
+
+                        <label for="comic-resena">¿Qué cómic quieres reseñar?</label>
+
+                        <select id="comic-resena" name="comic" required>
+
+                            <option value="">Selecciona un cómic</option>
+                            <option value="Batman: Año Uno">Batman: Año Uno</option>
+                            <option value="Batman: El hombre que cae">Batman: El hombre que cae</option>
+                            <option value="Otro">Otro</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="campo-formulario">
+
+                        <label for="calificacion-resena">Tu calificación</label>
+
+                        <select id="calificacion-resena" name="calificacion" required>
+
+                            <option value="">Selecciona una calificación</option>
+                            <option value="5 estrellas">★★★★★ - Excelente</option>
+                            <option value="4 estrellas">★★★★ - Muy bueno</option>
+                            <option value="3 estrellas">★★★ - Bueno</option>
+                            <option value="2 estrellas">★★ - Regular</option>
+                            <option value="1 estrella">★ - No me gustó</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="campo-formulario">
+
+                        <label for="opinion-resena">Cuéntanos tu opinión</label>
+
+                        <textarea id="opinion-resena"
+                                  name="opinion"
+                                  rows="6"
+                                  placeholder="Comparte tu experiencia con esta historia..."
+                                  required></textarea>
+
+                    </div>
+
+
+                    <button type="submit" class="boton-resena">
+                        Enviar mi reseña
+                    </button>
+
+                </form>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>© 2026 Gotham Comics</p>
+
+        <p>Un espacio para los fanáticos del Caballero Oscuro.</p>
+
+    </footer>
+
+</body>
+
+</html>
