@@ -1,0 +1,472 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GOTHAM COMICS | Tienda</title>
+
+    <link rel="stylesheet" href="../styles.css">
+
+    <style>
+        /* SECCION TIENDA */
+
+        .tienda {
+            max-width: 1200px;
+            margin: auto;
+            padding: 35px 20px;
+        }
+
+        .titulo-tienda {
+            text-align: center;
+            color: #D6B45C;
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .descripcion-tienda {
+            text-align: center;
+            color: #ffffff;
+            margin-bottom: 35px;
+            font-size: 17px;
+        }
+
+        /* PRODUCTOS */
+
+        .productos-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .producto {
+            background-color: #202020;
+            border: 1px solid #D6B45C;
+            border-radius: 12px;
+            padding: 18px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .producto:hover {
+            transform: translateY(-5px);
+        }
+
+        .producto img {
+            width: 100%;
+            height: 230px;
+            object-fit: contain;
+            border-radius: 8px;
+            background-color: #ffffff;
+        }
+
+        .producto h3 {
+            color: #D6B45C;
+            font-size: 21px;
+            margin: 15px 0 10px;
+        }
+
+        .producto p {
+            color: #ffffff;
+            line-height: 1.5;
+        }
+
+        .precio {
+            color: #D6B45C !important;
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        .producto button,
+        .carrito button {
+            background-color: #D6B45C;
+            color: #151515;
+            border: none;
+            padding: 12px 18px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .producto button:hover,
+        .carrito button:hover {
+            background-color: #ffffff;
+        }
+
+        /* CARRITO */
+
+        .carrito {
+            background-color: #202020;
+            border: 1px solid #D6B45C;
+            border-radius: 12px;
+            padding: 25px;
+            margin-top: 50px;
+        }
+
+        .carrito h2 {
+            color: #D6B45C;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .item-carrito {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            border-bottom: 1px solid #555;
+            padding: 15px 0;
+            color: #ffffff;
+        }
+
+        .item-carrito p {
+            margin: 5px 0;
+        }
+
+        .total {
+            text-align: right;
+            color: #D6B45C;
+            font-size: 24px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+
+        .carrito-vacio {
+            color: #ffffff;
+            text-align: center;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 850px) {
+            .productos-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 550px) {
+            .productos-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .titulo-tienda {
+                font-size: 28px;
+            }
+
+            .item-carrito {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+
+    <header>
+
+        <img src="../Imagenes/Logo.png"
+             alt="Logo de Batman"
+             class="logo">
+
+        <h1>GOTHAM COMICS<span class="copyright">©</span></h1>
+
+        <p class="subtitulo">Todo lo que debes saber sobre Batman</p>
+
+    </header>
+
+    <!-- MENU DE NAVEGACION -->
+
+    <nav>
+
+        <div class="menu-contenedor">
+
+            <img src="../Imagenes/Batman-BrazosCruzados.png"
+                 alt="Batman con los brazos cruzados"
+                 class="batman-menu">
+
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="comics.html">Cómics</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+                <li><a href="historia.html">Historia</a></li>
+                <li><a href="villanos.html">Villanos</a></li>
+                <li><a href="reseñas.html">Reseñas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+
+            <img src="../Imagenes/Batman-Capa.png"
+                 alt="Batman con capa"
+                 class="batman-menu">
+
+        </div>
+
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main>
+
+        <section class="tienda">
+
+            <h2 class="titulo-tienda">TIENDA GOTHAM</h2>
+
+            <p class="descripcion-tienda">
+                Lleva el universo del Caballero Oscuro con vos.
+                Descubrí nuestro merchandising exclusivo.
+            </p>
+
+            <!-- CATALOGO DE PRODUCTOS -->
+
+            <div class="productos-grid">
+
+                <article class="producto">
+
+                    <img src="../Imagenes/FiguraBatman.jpg"
+                         alt="Figura coleccionable de Batman">
+
+                    <h3>Figura de Batman</h3>
+
+                    <p>Figura coleccionable del protector de Gotham.</p>
+
+                    <p class="precio">$35.000</p>
+
+                    <button onclick="agregarAlCarrito(1)">
+                        Agregar al carrito
+                    </button>
+
+                </article>
+
+                <article class="producto">
+
+                    <img src="../Imagenes/FiguraJoker.jpg"
+                         alt="Figura coleccionable del Joker">
+
+                    <h3>Figura del Joker</h3>
+
+                    <p>El villano más impredecible de Ciudad Gótica.</p>
+
+                    <p class="precio">$30.000</p>
+
+                    <button onclick="agregarAlCarrito(2)">
+                        Agregar al carrito
+                    </button>
+
+                </article>
+
+                <article class="producto">
+
+                    <img src="../Imagenes/TazaBatman.jpg"
+                         alt="Taza negra con logo de Batman">
+
+                    <h3>Taza Batman</h3>
+
+                    <p>Ideal para acompañar tus noches de películas y cómics.</p>
+
+                    <p class="precio">$12.000</p>
+
+                    <button onclick="agregarAlCarrito(3)">
+                        Agregar al carrito
+                    </button>
+
+                </article>
+
+                <article class="producto">
+
+                    <img src="../Imagenes/CamisaBatman.jpg"
+                         alt="Remera negra de Batman">
+
+                    <h3>Remera Batman</h3>
+
+                    <p>Mostrá tu pasión por el Caballero Oscuro.</p>
+
+                    <p class="precio">$18.000</p>
+
+                    <button onclick="agregarAlCarrito(4)">
+                        Agregar al carrito
+                    </button>
+
+                </article>
+
+                <article class="producto">
+
+                    <img src="../Imagenes/MochilaBatman.jpg"
+                         alt="Mochila temática de Batman">
+
+                    <h3>Mochila Gotham</h3>
+
+                    <p>Una mochila para llevar Gotham a todas partes.</p>
+
+                    <p class="precio">$42.000</p>
+
+                    <button onclick="agregarAlCarrito(5)">
+                        Agregar al carrito
+                    </button>
+
+                </article>
+
+                <article class="producto">
+
+                    <img src="../Imagenes/gitLlaveroBatman.jpg"
+                         alt="Llavero con logo de Batman">
+
+                    <h3>Llavero Batman</h3>
+
+                    <p>Un pequeño detalle para los verdaderos fanáticos.</p>
+
+                    <p class="precio">$8.000</p>
+
+                    <button onclick="agregarAlCarrito(6)">
+                        Agregar al carrito
+                    </button>
+
+                </article>
+
+            </div>
+
+            <!-- CARRITO DE COMPRAS -->
+
+            <section class="carrito">
+
+                <h2>MI CARRITO</h2>
+
+                <div id="carrito-container">
+
+                    <p class="carrito-vacio">
+                        Tu carrito está vacío.
+                    </p>
+
+                </div>
+
+                <p class="total">
+                    Total: $<span id="total">0</span>
+                </p>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PAGINA -->
+
+    <footer>
+
+        <p>© 2026 Gotham Comics</p>
+
+        <p>
+            Un espacio para los fanáticos del Caballero Oscuro.
+        </p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        // Array de productos disponibles
+
+        const productos = [
+
+            { id: 1, nombre: "Figura de Batman", precio: 35000 },
+
+            { id: 2, nombre: "Figura del Joker", precio: 30000 },
+
+            { id: 3, nombre: "Taza Batman", precio: 12000 },
+
+            { id: 4, nombre: "Remera Batman", precio: 18000 },
+
+            { id: 5, nombre: "Mochila Gotham", precio: 42000 },
+
+            { id: 6, nombre: "Llavero Batman", precio: 8000 }
+
+        ];
+
+        // Array que almacena los productos agregados
+
+        let carrito = [];
+
+        // Funcion para agregar productos
+
+        function agregarAlCarrito(id) {
+
+            const productoEncontrado = productos.find(
+                producto => producto.id === id
+            );
+
+            carrito.push(productoEncontrado);
+
+            actualizarCarrito();
+
+        }
+
+        // Funcion para eliminar productos
+
+        function eliminarDelCarrito(indice) {
+
+            carrito.splice(indice, 1);
+
+            actualizarCarrito();
+
+        }
+
+        // Funcion para actualizar el carrito
+
+        function actualizarCarrito() {
+
+            const contenedor = document.getElementById("carrito-container");
+
+            const totalElemento = document.getElementById("total");
+
+            contenedor.innerHTML = "";
+
+            let total = 0;
+
+            if (carrito.length === 0) {
+
+                contenedor.innerHTML = `
+                    <p class="carrito-vacio">
+                        Tu carrito está vacío.
+                    </p>
+                `;
+
+            }
+
+            carrito.forEach((producto, indice) => {
+
+                total += producto.precio;
+
+                const item = document.createElement("div");
+
+                item.classList.add("item-carrito");
+
+                item.innerHTML = `
+                    <div>
+                        <strong>${producto.nombre}</strong>
+                        <p>$${producto.precio.toLocaleString("es-AR")}</p>
+                    </div>
+
+                    <button onclick="eliminarDelCarrito(${indice})">
+                        Eliminar
+                    </button>
+                `;
+
+                contenedor.appendChild(item);
+
+            });
+
+            totalElemento.textContent = total.toLocaleString("es-AR");
+
+        }
+
+    </script>
+
+</body>
+
+</html>
