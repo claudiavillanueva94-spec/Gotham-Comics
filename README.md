@@ -79,6 +79,6 @@ git clone https://github.com/claudiavillanueva94-spec/Gotham-Comics.git
 ## 👩‍💻 Autora
 
 **Claudia Villanueva**
-DNI : 95918320
+DNI : 19141473
 
 Proyecto desarrollado con fines educativos para el curso de Front End.
