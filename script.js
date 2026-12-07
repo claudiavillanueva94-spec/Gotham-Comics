@@ -206,3 +206,94 @@ function finalizarCompra() {
     actualizarCarrito();
 
 }
+
+// OBTENER PRODUCTOS DESDE UNA API
+
+fetch("https://fakestoreapi.com/products")
+
+    .then(response => response.json())
+
+    .then(data => {
+
+        const contenedor = document.getElementById("productos-container");
+
+        contenedor.innerHTML = "";
+
+        data.forEach(producto => {
+
+    contenedor.innerHTML += `
+        <article class="producto">
+
+            <img src="${producto.image}" alt="${producto.title}">
+
+            <h3>${producto.title}</h3>
+
+            <p>${producto.description}</p>
+
+            <p class="precio">$${producto.price}</p>
+
+            <button onclick="agregarProductoAPI(${producto.id})">
+                Agregar al carrito
+            </button>
+
+        </article>
+    `;
+
+
+
+        });
+
+    })
+
+    .catch(error => {
+
+        console.error("Error al obtener productos:", error);
+
+        document.getElementById("productos-container").innerHTML =
+            "<p>No se pudieron cargar los productos.</p>";
+
+    });
+
+    // AGREGAR PRODUCTOS DE LA API AL CARRITO
+
+
+function agregarProductoAPI(id) {
+
+    fetch("https://fakestoreapi.com/products/" + id)
+
+        .then(response => response.json())
+
+        .then(producto => {
+
+            // Convertir dólares a pesos argentinos
+
+            const precioEnPesos = producto.price * 1500; //se toma el dolar a 1500 para que puedan sumarse
+
+            const productoEncontrado = carrito.find(
+                item => item.id === "api-" + producto.id
+            );
+
+            if (productoEncontrado) {
+
+                productoEncontrado.cantidad++;
+
+            } else {
+
+                carrito.push({
+
+                    id: "api-" + producto.id,
+                    nombre: producto.title,
+                    precio: precioEnPesos,
+                    cantidad: 1
+
+                });
+
+            }
+
+            actualizarCarrito();
+
+        })
+
+        .catch(error => console.error("Error al agregar producto:", error));
+
+}

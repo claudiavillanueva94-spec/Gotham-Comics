@@ -2774,3 +2774,38 @@ img {
     display: block;
     margin: 0 auto;
 }
+
+/* AJUSTE DE IMÁGENES DE LA HISTORIA */
+
+.historia-bloque img {
+    height: 380px;
+    object-fit: contain;
+    object-position: center;
+    background-color: #151B24;
+}
+
+/* IMÁGENES DE LOS BLOQUES DE HISTORIA */
+
+.historia-bloque {
+    grid-template-columns: 350px minmax(0, 1fr);
+    gap: 30px;
+    align-items: center;
+}
+
+.historia-bloque img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    object-position: center;
+    background-color: #151B24;
+}
+
+@media (max-width: 800px) {
+    .historia-bloque {
+        grid-template-columns: 1fr;
+    }
+
+    .historia-bloque img {
+        height: 280px;
+    }
+}
