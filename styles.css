@@ -2729,5 +2729,48 @@ header {
 
 }
 
-/* AJUSTES PARA TELÉFONOS PEQUEÑOS */
+/* NORMALIZACIÓN GENERAL DE TODAS LAS PÁGINAS */
 
+* {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    margin: 0;
+}
+
+body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+header,
+nav,
+footer {
+    width: 100%;
+}
+
+main {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 30px 25px;
+}
+
+/* Imágenes adaptables */
+
+img {
+    max-width: 100%;
+}
+
+/* NORMALIZACIÓN DE IMÁGENES DE VILLANOS */
+
+.villano-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
