@@ -334,7 +334,11 @@
 
             <section class="carrito">
 
-                <h2>MI CARRITO</h2>
+    <h2>MI CARRITO</h2>
+
+    <p class="contador">
+        Productos en el carrito: <span id="contador-carrito">0</span>
+    </p>
 
                 <div id="carrito-container">
 
@@ -345,8 +349,14 @@
                 </div>
 
                 <p class="total">
-                    Total: $<span id="total">0</span>
-                </p>
+    Total: $<span id="total">0</span>
+</p>
+
+<button id="finalizar-compra" onclick="finalizarCompra()">
+    Finalizar compra
+</button>
+
+<p id="mensaje-compra" role="status" aria-live="polite"></p>
 
             </section>
 
@@ -366,106 +376,9 @@
 
     </footer>
 
-    <!-- JAVASCRIPT -->
 
-    <script>
-
-        // Array de productos disponibles
-
-        const productos = [
-
-            { id: 1, nombre: "Figura de Batman", precio: 35000 },
-
-            { id: 2, nombre: "Figura del Joker", precio: 30000 },
-
-            { id: 3, nombre: "Taza Batman", precio: 12000 },
-
-            { id: 4, nombre: "Remera Batman", precio: 18000 },
-
-            { id: 5, nombre: "Mochila Gotham", precio: 42000 },
-
-            { id: 6, nombre: "Llavero Batman", precio: 8000 }
-
-        ];
-
-        // Array que almacena los productos agregados
-
-        let carrito = [];
-
-        // Funcion para agregar productos
-
-        function agregarAlCarrito(id) {
-
-            const productoEncontrado = productos.find(
-                producto => producto.id === id
-            );
-
-            carrito.push(productoEncontrado);
-
-            actualizarCarrito();
-
-        }
-
-        // Funcion para eliminar productos
-
-        function eliminarDelCarrito(indice) {
-
-            carrito.splice(indice, 1);
-
-            actualizarCarrito();
-
-        }
-
-        // Funcion para actualizar el carrito
-
-        function actualizarCarrito() {
-
-            const contenedor = document.getElementById("carrito-container");
-
-            const totalElemento = document.getElementById("total");
-
-            contenedor.innerHTML = "";
-
-            let total = 0;
-
-            if (carrito.length === 0) {
-
-                contenedor.innerHTML = `
-                    <p class="carrito-vacio">
-                        Tu carrito está vacío.
-                    </p>
-                `;
-
-            }
-
-            carrito.forEach((producto, indice) => {
-
-                total += producto.precio;
-
-                const item = document.createElement("div");
-
-                item.classList.add("item-carrito");
-
-                item.innerHTML = `
-                    <div>
-                        <strong>${producto.nombre}</strong>
-                        <p>$${producto.precio.toLocaleString("es-AR")}</p>
-                    </div>
-
-                    <button onclick="eliminarDelCarrito(${indice})">
-                        Eliminar
-                    </button>
-                `;
-
-                contenedor.appendChild(item);
-
-            });
-
-            totalElemento.textContent = total.toLocaleString("es-AR");
-
-        }
-
-    </script>
+    
+    <script src="../script.js"></script>
 
 </body>
 
